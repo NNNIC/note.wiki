@@ -2,4 +2,5 @@
 
 ## Links
 
-* [【Azure】AzureVMにDiskを追加する](https://soma-engineering.com/cloud/azure/add-disk-azureportal/2018/06/05/)
+* [AzureVMにDiskを追加する](https://soma-engineering.com/cloud/azure/add-disk-azureportal/2018/06/05/)
+* [仮想マシンのサイズ変更](https://cloudsteady.jp/post/34100/)
