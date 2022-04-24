@@ -1,0 +1,3 @@
+# Note
+
+## Azure Virtual Machine
